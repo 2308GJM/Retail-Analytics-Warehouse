@@ -14,6 +14,15 @@ _To be completed as the project progresses._
 ## Tech stack
 PostgreSQL, SQL (CTEs, window functions), Docker Compose, GitHub Actions
 
+## Getting started
+1. Copy `.env.example` to `.env` and set a password
+2. Run `docker compose up -d`
+3. Check health with `docker compose ps` (status should be `healthy`)
+4. Connect with any SQL client using the values in `.env`
+5. Schemas `staging`, `warehouse` and `reporting` are created automatically
+
+If port 5432 is in use, change `POSTGRES_PORT` in `.env`.
+
 ## Project status
 - [ ] Business brief and user stories
 - [ ] Source data generated
